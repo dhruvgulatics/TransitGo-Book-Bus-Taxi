@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | TransitGo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+  <main class="auth-wrap">
+    <form id="loginForm" class="card auth-card">
+      <h1>Welcome back</h1>
+      <label>Email<input id="loginEmail" type="email" required></label>
+      <label>Password<input id="loginPassword" type="password" required></label>
+      <button class="btn btn-primary full" type="submit">Login</button>
+      <p>New user? <a href="signup.html">Create account</a></p>
+      <a href="index.html">← Back to home</a>
+    </form>
+  </main>
+  <div id="toastContainer" class="toast-wrap"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

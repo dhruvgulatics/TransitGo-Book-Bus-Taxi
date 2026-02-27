@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | TransitGo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkout">
+  <header class="navbar"><div class="container nav-inner"><a class="brand" href="index.html">TransitGo</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="bus-results.html">Buses</a><a href="taxi-booking.html">Taxi</a><a href="dashboard.html">Dashboard</a></nav><div class="nav-actions"><button id="themeToggle" class="icon-btn">🌓</button></div></div></header>
+  <main class="container page-gap">
+    <h1>Checkout</h1>
+    <div class="layout-two">
+      <form id="checkoutForm" class="card">
+        <h3>Passenger Details</h3>
+        <label>Full Name<input id="fullName" type="text" required></label>
+        <label>Age<input id="age" type="number" min="1" required></label>
+        <label>Contact Email<input id="email" type="email" required></label>
+        <label>Phone<input id="phone" type="tel" required></label>
+        <h3>Payment Method</h3>
+        <label><input type="radio" name="pay" value="Card" checked> Card</label>
+        <label><input type="radio" name="pay" value="UPI"> UPI</label>
+        <label><input type="radio" name="pay" value="Wallet"> Wallet</label>
+        <button class="btn btn-primary full" type="submit">Confirm Booking</button>
+      </form>
+      <aside class="card sticky-mobile" id="checkoutSummary">
+        <h3>Booking Summary</h3>
+        <p id="summaryType">Type: Bus</p>
+        <p id="summaryRoute">Route: -</p>
+        <p id="summarySeats">Seats: -</p>
+        <p id="summaryTotal">Total: ₹0</p>
+      </aside>
+    </div>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="bus-results.html">Bus</a><a href="taxi-booking.html">Taxi</a><a href="dashboard.html" class="active">Trips</a></nav>
+  <button class="chat-fab" id="chatFab">💬</button>
+  <div id="toastContainer" class="toast-wrap"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

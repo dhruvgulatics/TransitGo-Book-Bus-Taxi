@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taxi Booking | TransitGo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="taxi-booking">
+  <header class="navbar"><div class="container nav-inner"><a class="brand" href="index.html">TransitGo</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="bus-results.html">Buses</a><a class="active" href="taxi-booking.html">Taxi</a><a href="dashboard.html">Dashboard</a></nav><div class="nav-actions"><button id="themeToggle" class="icon-btn">🌓</button></div></div></header>
+
+  <main class="container page-gap">
+    <h1>Book Taxi</h1>
+    <div class="layout-two">
+      <section class="card map-box">Google Maps Placeholder</section>
+      <section class="card">
+        <label>Pickup location<input id="pickup" type="text" placeholder="Airport terminal"></label>
+        <label>Drop location<input id="drop" type="text" placeholder="Hotel / destination"></label>
+        <div id="vehicleCards" class="grid cols-2"></div>
+        <p>Estimated Fare: <strong id="fareEstimate">₹0</strong></p>
+        <button id="bookTaxi" class="btn btn-primary full">Book now</button>
+      </section>
+    </div>
+  </main>
+
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="bus-results.html">Bus</a><a class="active" href="taxi-booking.html">Taxi</a><a href="dashboard.html">Trips</a></nav>
+  <button class="chat-fab" id="chatFab">💬</button>
+  <div id="toastContainer" class="toast-wrap"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

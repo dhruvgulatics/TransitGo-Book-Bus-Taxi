@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bus Results | TransitGo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="bus-results">
+  <header class="navbar"><div class="container nav-inner"><a class="brand" href="index.html">TransitGo</a><nav class="desktop-nav"><a href="index.html">Home</a><a class="active" href="bus-results.html">Buses</a><a href="taxi-booking.html">Taxi</a><a href="dashboard.html">Dashboard</a></nav><div class="nav-actions"><button id="themeToggle" class="icon-btn">🌓</button></div></div></header>
+
+  <main class="container page-gap">
+    <div class="page-head">
+      <h1>Bus Search Results</h1>
+      <button id="filterToggle" class="btn btn-outline mobile-only">Filters</button>
+    </div>
+    <div class="layout-two">
+      <aside id="filters" class="card filters">
+        <h3>Filters</h3>
+        <label>Max Price: <span id="priceValue">₹2000</span>
+          <input id="priceRange" type="range" min="200" max="3000" value="2000">
+        </label>
+        <div class="check-group">
+          <p>Bus Type</p>
+          <label><input type="checkbox" value="AC" checked> AC</label>
+          <label><input type="checkbox" value="Non-AC" checked> Non-AC</label>
+          <label><input type="checkbox" value="Sleeper" checked> Sleeper</label>
+          <label><input type="checkbox" value="Seater" checked> Seater</label>
+        </div>
+        <label>Departure Time
+          <select id="depTime"><option value="all">Any</option><option value="morning">Morning</option><option value="afternoon">Afternoon</option><option value="night">Night</option></select>
+        </label>
+        <label>Min Rating
+          <select id="rating"><option value="0">Any</option><option value="3">3+</option><option value="4">4+</option></select>
+        </label>
+      </aside>
+      <section>
+        <div id="busSkeleton" class="grid cols-1"></div>
+        <div id="busList" class="grid cols-1"></div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="bottom-nav"><a href="index.html">Home</a><a class="active" href="bus-results.html">Bus</a><a href="taxi-booking.html">Taxi</a><a href="dashboard.html">Trips</a></nav>
+  <button class="chat-fab" id="chatFab">💬</button>
+  <div id="toastContainer" class="toast-wrap"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
